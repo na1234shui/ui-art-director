@@ -1,0 +1,6 @@
+interface:
+  display_name: "UI Art Director"
+  short_description: "Senior art direction for premium UI"
+  default_prompt: "Use $ui-art-director to choose the right UI style, create a project style profile, and produce a beautiful, premium, consistent interface."
+policy:
+  allow_implicit_invocation: true
